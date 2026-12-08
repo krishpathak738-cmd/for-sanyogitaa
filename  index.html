@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>MERE HONE WALE BAACHO KI MAA ❤️💋</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fira+Code:wght@500;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #12040a;
+    color: #4a1c28;
+    min-height: 100vh;
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .app-shell {
+    width: 100%;
+    max-width: 440px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #fdf6ee 0%, #fae8e8 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 72px 18px 32px;
+    box-shadow: 0 0 40px rgba(120, 40, 60, 0.18);
+    transition: background 0.7s ease, color 0.7s ease;
+  }
+
+  .app-shell.lock-theme {
+    background: radial-gradient(circle at 50% 20%, #3d0c24 0%, #1a040f 65%, #0c0106 100%);
+    color: #ffe4ec;
+  }
+
+  .app-shell.nahi-theme {
+    background: linear-gradient(180deg, #e0f2fe 0%, #ede9fe 100%);
+    color: #1e3a8a;
+  }
+
+  .app-shell.final-royal-theme {
+    background: radial-gradient(circle at top, #3b0d2a 0%, #170618 100%);
+    color: #ffe4ec;
+  }
+
+  .app-shell.naughty-dark-theme {
+    background: radial-gradient(circle at 20% 15%, #4a041a 0%, #140208 65%, #090104 100%);
+    color: #ffe4ec;
+  }
+
+  .app-shell.love-recreate-theme {
+    background: linear-gradient(165deg, #ffe4ec 0%, #ffc2d4 45%, #f9a8d4 100%);
+    color: #590d22;
+  }
+
+  .app-shell.malkinn-theme {
+    background: radial-gradient(circle at 50% 10%, #590d22 0%, #2b0614 55%, #16020a 100%);
+    color: #fff0f3;
+  }
+
+  .app-shell.error-white-theme {
+    background: #ffffff !important;
+    color: #111111 !important;
+    padding: 24px 18px;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .top-bar {
+    position: absolute;
+    top: 14px;
+    left: 12px;
+    right: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    z-index: 50;
+  }
+
+  .pill-btn {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1.5px solid #edd4d8;
+    color: #5a2230;
+    padding: 6px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    flex-shrink: 0;
+  }
+
+  .top-badge {
+    font-size: 9.5px;
+    font-weight: 800;
+    color: #9e1b32;
+    background: #ffe5ec;
+    padding: 6px 10px;
+    border-radius: 999px;
+    text-align: center;
+    line-height: 1.25;
+    border: 1px solid #f7cad8;
+    box-shadow: 0 2px 8px rgba(158, 27, 50, 0.08);
+    margin: 0 auto;
+  }
+
+  .sound-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1.5px solid #edd4d8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .screen {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    animation: fadeSlide 0.45s ease;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hidden { display: none !important; }
+
+  .cta-btn {
+    background: linear-gradient(135deg, #9e1b32 0%, #c92a48 100%);
+    color: #fff;
+    border: none;
+    padding: 15px 28px;
+    border-radius: 999px;
+    font-size: 15.5px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(158, 27, 50, 0.32);
+    transition: transform 0.15s ease;
+    width: 100%;
+    max-width: 300px;
+  }
+  .cta-btn:active { transform: scale(0.96); }
+  .cta-btn:disabled { background: #e8b8c2; box-shadow: none; cursor: not-allowed; }
+
+  .lock-card {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(14px);
+    border: 1.5px solid rgba(255, 133, 168, 0.45);
+    border-radius: 24px;
+    padding: 30px 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), inset 0 0 30px rgba(255, 77, 136, 0.12);
+  }
+  .lock-icon-ring {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff4d88 0%, #9e1b32 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    box-shadow: 0 0 25px rgba(255, 77, 136, 0.6);
+    animation: pulseGlow 2s infinite;
+  }
+  @keyframes pulseGlow {
+    0%, 100% { transform: scale(1); box-shadow: 0 0 20px rgba(255, 77, 136, 0.5); }
+    50% { transform: scale(1.06); box-shadow: 0 0 35px rgba(255, 77, 136, 0.85); }
+  }
+  .pass-input {
+    width: 210px;
+    padding: 14px 16px;
+    margin: 18px auto 10px;
+    border-radius: 14px;
+    border: 2px solid #ff759f;
+    background: rgba(20, 4, 12, 0.75);
+    color: #fff;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 10px;
+    text-align: center;
+    outline: none;
+    display: block;
+    box-shadow: 0 6px 20px rgba(255, 77, 136, 0.25);
+  }
+  .pass-input::placeholder {
+    letter-spacing: 6px;
+    color: rgba(255, 180, 200, 0.35);
+    font-size: 20px;
+  }
+  .hint-pink {
+    color: #ff75b5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 18px;
+  }
+  .shake-err {
+    animation: errShake 0.35s ease;
+    border-color: #ef4444 !important;
+  }
+  @keyframes errShake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    75% { transform: translateX(8px); }
+  }
+
+  .postcard {
+    background: #fffdf9;
+    width: 100%;
+    border-radius: 16px;
+    padding: 24px 22px;
+    box-shadow: 0 16px 35px rgba(130, 50, 70, 0.14);
+    border: 1px solid #f0dede;
+    text-align: left;
+    position: relative;
+    margin-bottom: 26px;
+  }
+  .stamp-box {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    width: 56px;
+    height: 64px;
+    border: 2px dashed #e2b6be;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    background: #fff6f7;
+  }
+  .post-to { font-size: 11px; letter-spacing: 1.5px; color: #b5838d; font-weight: 700; }
+  .post-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #801326;
+    margin-top: 6px;
+    line-height: 1.2;
+    padding-right: 65px;
+  }
+  .post-subname {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: #d6336c;
+    margin-top: 2px;
+    display: block;
+  }
+  .post-lines {
+    border-top: 1px solid #f0e2e2;
+    padding-top: 14px;
+    margin-top: 16px;
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: #5c2a36;
+  }
+
+  .rose-layer {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 100;
+    overflow: hidden;
+  }
+  .falling-rose {
+    position: absolute;
+    top: -60px;
+    font-size: 42px;
+    animation: dropRose 2.6s ease-in forwards;
+  }
+  @keyframes dropRose {
+    0% { transform: translateY(0) rotate(0deg) scale(0.8); opacity: 1; }
+    100% { transform: translateY(115vh) rotate(240deg) scale(1.2); opacity: 0.9; }
+  }
+
+  .script-heading {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    color: #801326;
+    margin-bottom: 4px;
+  }
+  .quote-card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid #f2d5da;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 18px 0;
+    font-size: 17px;
+    line-height: 1.7;
+    box-shadow: 0 8px 20px rgba(150, 60, 80, 0.08);
+  }
+  .hl-pink { background: #ffd6e0; padding: 2px 7px; border-radius: 6px; font-weight: 700; color: #9e1b32; }
+  .hl-green { background: #d8f3dc; padding: 2px 7px; border-radius: 6px; font-weight: 700; color: #1b4332; }
+  .hl-yellow { background: #fff3b0; padding: 2px 7px; border-radius: 6px; font-weight: 700; color: #7f4f24; }
+
+  .archery-arena {
+    width: 100%;
+    height: 180px;
+    background: rgba(255,255,255,0.65);
+    border: 1.5px dashed #f0c2cc;
+    border-radius: 20px;
+    margin: 20px 0 14px;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    overflow: hidden;
+  }
+  .bow-left {
+    font-size: 56px;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.25s ease;
+    z-index: 5;
+  }
+  .bow-left.aiming { transform: translateY(-10px) rotate(-14deg) scale(1.1); }
+  .flying-arrow {
+    position: absolute;
+    left: 65px;
+    font-size: 36px;
+    opacity: 0;
+    transition: left 0.55s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.15s;
+    z-index: 4;
+  }
+  .flying-arrow.shoot { opacity: 1; left: calc(100% - 105px); }
+  .heart-right {
+    font-size: 74px;
+    filter: drop-shadow(0 10px 20px rgba(255, 77, 136, 0.4));
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+    z-index: 3;
+  }
+
+  .grid-card {
+    background: #fff8fa;
+    background-image: linear-gradient(rgba(220, 38, 38, 0.07) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(220, 38, 38, 0.07) 1px, transparent 1px);
+    background-size: 26px 26px;
+    padding: 32px 20px;
+    border-radius: 22px;
+    width: 100%;
+    border: 1.5px solid #fecdd3;
+    box-shadow: 0 16px 36px rgba(220, 38, 38, 0.15);
+  }
+  .red-love-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 56px;
+    color: #e11d48;
+    text-shadow: 0 4px 14px rgba(225, 29, 72, 0.25);
+    margin: 6px 0;
+  }
+  .hug-illustration {
+    width: 150px;
+    height: 150px;
+    margin: 14px auto;
+    background: #ffe4e6;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 22px rgba(225, 29, 72, 0.18);
+    border: 3px solid #fda4af;
+  }
+
+  .museum-door {
+    width: 235px;
+    height: 315px;
+    background: linear-gradient(145deg, #7c1d36 0%, #4a0e1e 60%, #360814 100%);
+    border-radius: 120px 120px 10px 10px;
+    border: 8px solid #d4a373;
+    outline: 3px solid #faedcd;
+    margin: 16px auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 38px;
+    cursor: pointer;
+    box-shadow: inset 0 0 25px rgba(0,0,0,0.5), 0 20px 40px rgba(74, 13, 29, 0.35);
+    transition: all 0.5s ease;
+  }
+  .museum-door::before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border: 2px solid rgba(255, 214, 165, 0.35);
+    border-radius: 105px 105px 4px 4px;
+    pointer-events: none;
+  }
+  .museum-door.opened {
+    background: radial-gradient(circle, #fffbeb 0%, #fde68a 60%, #f59e0b 100%);
+    box-shadow: 0 0 45px rgba(245, 158, 11, 0.5);
+  }
+  .door-shake { animation: knockShake 0.32s ease; }
+  @keyframes knockShake {
+    0%, 100% { transform: scale(1) rotate(0deg); }
+    25% { transform: scale(0.95) rotate(-2deg); }
+    75% { transform: scale(1.03) rotate(2deg); }
+  }
+  .door-plaque {
+    background: linear-gradient(180deg, #fffdf7 0%, #faedcd 100%);
+    color: #591124;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    border: 1.5px solid #d4a373;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  .door-knocker {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 6px solid #fbbf24;
+    margin-top: 26px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+    animation: pulseRing 1.4s infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+  }
+  @keyframes pulseRing {
+    0% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7); }
+    100% { box-shadow: 0 0 0 20px rgba(251, 191, 36, 0); }
+  }
+  .knock-badge {
+    margin-top: 14px;
+    background: rgba(255,255,255,0.18);
+    color: #fde68a;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .dodging-arena {
+    width: 100%;
+    height: 220px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1.5px dashed #f497b6;
+    border-radius: 18px;
+    position: relative;
+    margin: 18px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .red-yes-btn {
+    background: #dc2626;
+    color: #fff;
+    border: none;
+    padding: 13px 32px;
+    border-radius: 999px;
+    font-size: 17px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.4);
+    position: absolute;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .room-badge {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #b5445c;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .room-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #591124;
+    margin-bottom: 6px;
+  }
+
+  /* ROOM 1: Scratch Gallery */
+  .scratch-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    margin: 14px 0 20px;
+  }
+  .scratch-frame {
+    background: #fff;
+    padding: 10px 10px 14px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(100, 30, 50, 0.1);
+    border: 1px solid #f0d6dc;
+  }
+  .scratch-wrap {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #f8e8ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .scratch-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .fix-rotate-left {
+    transform: rotate(-90deg) scale(1.42);
+  }
+  .scratch-canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: pointer; touch-action: none; z-index: 5; }
+
+  .notes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    margin: 16px 0 20px;
+  }
+  .note-card {
+    background: #fffdf7;
+    border: 1.5px solid #edd8c5;
+    border-radius: 12px;
+    min-height: 105px;
+    padding: 14px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 5px 14px rgba(130, 70, 50, 0.08);
+    transition: all 0.25s ease;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #591124;
+  }
+  .note-card.opened { background: #fff0f4; border-color: #f497b6; }
+  .note-card:last-child { grid-column: span 2; }
+
+  .wax-envelope {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, #c98a5b 0%, #a86b3e 100%);
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    cursor: pointer;
+    box-shadow: 0 14px 30px rgba(130, 70, 30, 0.25);
+  }
+  .wax-seal {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #9e1b32;
+    color: #ffd6e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+    border: 3px solid #7a1023;
+  }
+  .letter-paper {
+    background: #fffdf9;
+    border: 1.5px solid #edd8dc;
+    border-radius: 16px;
+    padding: 22px 18px;
+    text-align: left;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: #4a1c28;
+    margin: 14px 0 20px;
+    box-shadow: 0 10px 25px rgba(120, 40, 60, 0.1);
+  }
+
+  .promise-box {
+    background: #fffdf9;
+    border: 1.5px solid #edd6dc;
+    border-radius: 16px;
+    padding: 20px 16px;
+    width: 100%;
+    margin: 16px 0 20px;
+    position: relative;
+    text-align: left;
+  }
+  .promise-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px dashed #f0d6dc;
+    cursor: pointer;
+    font-size: 14.5px;
+    font-weight: 600;
+  }
+  .promise-item:last-child { border-bottom: none; }
+  .p-check {
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    border: 2px solid #c92a48;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    color: #fff;
+    font-size: 13px;
+    margin-top: 2px;
+  }
+  .promise-item.checked .p-check { background: #c92a48; }
+  .sealed-stamp {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-12deg);
+    border: 3px solid #c92a48;
+    color: #c92a48;
+    background: rgba(255, 240, 244, 0.92);
+    padding: 6px 16px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 18px;
+    pointer-events: none;
+  }
+
+  .days-big {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    font-weight: 700;
+    color: #c92a48;
+    line-height: 1;
+    margin: 8px 0;
+  }
+  .keepsake-card {
+    background: #fffdf9;
+    border: 1.5px solid #edd6dc;
+    border-radius: 18px;
+    padding: 20px 16px;
+    width: 100%;
+    margin: 14px 0;
+    box-shadow: 0 12px 28px rgba(130, 50, 70, 0.12);
+  }
+  .small-choice-btn {
+    padding: 8px 22px;
+    border-radius: 999px;
+    border: 1.5px solid #c92a48;
+    background: #fff;
+    color: #9e1b32;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .small-choice-btn.yes {
+    background: #c92a48;
+    color: #fff;
+  }
+
+  .reply-textarea {
+    width: 100%;
+    min-height: 95px;
+    border-radius: 14px;
+    border: 2px solid #f472b6;
+    background: rgba(255, 255, 255, 0.95);
+    color: #4a1c28;
+    padding: 12px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14.5px;
+    margin: 12px 0;
+    outline: none;
+    resize: none;
+  }
+
+  .secret-prompt-box {
+    width: 100%;
+    background: rgba(255, 117, 159, 0.14);
+    border: 1.5px dashed #f472b6;
+    border-radius: 16px;
+    padding: 14px;
+    margin-top: 12px;
+  }
+
+  .naughty-card {
+    width: 100%;
+    background: linear-gradient(160deg, #1f050e 0%, #330817 100%);
+    border: 1.5px solid #fb7185;
+    border-radius: 18px;
+    padding: 18px 14px;
+    margin: 14px 0;
+    box-shadow: 0 14px 35px rgba(225, 29, 72, 0.35);
+  }
+  .naughty-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #fda4af;
+    line-height: 1.45;
+    margin-bottom: 14px;
+  }
+  .photo-card-frame {
+    background: #fff;
+    padding: 8px 8px 12px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    width: 100%;
+  }
+  .photo-box-inner {
+    width: 100%;
+    height: 270px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1a040c;
+  }
+  .photo-box-inner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .malkinn-card {
+    width: 100%;
+    background: linear-gradient(155deg, rgba(255, 215, 130, 0.14) 0%, rgba(255, 77, 136, 0.16) 100%);
+    backdrop-filter: blur(12px);
+    border: 2px solid #fbbf24;
+    border-radius: 22px;
+    padding: 24px 18px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.5), inset 0 0 25px rgba(251, 191, 36, 0.15);
+  }
+  .malkinn-crown {
+    font-size: 46px;
+    margin-bottom: 8px;
+    filter: drop-shadow(0 4px 12px rgba(251, 191, 36, 0.6));
+  }
+  .malkinn-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    line-height: 1.55;
+    color: #fef3c7;
+    font-weight: 600;
+    margin-bottom: 14px;
+  }
+  .malkinn-input {
+    width: 100%;
+    min-height: 95px;
+    border-radius: 14px;
+    border: 2px solid #fbbf24;
+    background: rgba(255, 255, 255, 0.96);
+    color: #4a1c28;
+    padding: 12px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14.5px;
+    outline: none;
+    resize: none;
+  }
+
+  .tiny-white-click {
+    margin-top: 22px;
+    color: #ffffff;
+    font-size: 10px;
+    letter-spacing: 1px;
+    opacity: 0.85;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .error-terminal {
+    font-family: 'Fira Code', monospace;
+    text-align: left;
+    width: 100%;
+    color: #111;
+    font-size: 13px;
+    line-height: 1.65;
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 16px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+  .error-banner {
+    margin-top: 20px;
+    width: 100%;
+    background: #fef2f2;
+    border: 1.5px solid #ef4444;
+    color: #b91c1c;
+    font-family: 'Fira Code', monospace;
+    font-weight: 700;
+    font-size: 13.5px;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+  }
+  .creator-credit {
+    margin-top: 32px;
+    width: 100%;
+    text-align: center;
+    font-family: 'Fira Code', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: #374151;
+    letter-spacing: 1px;
+  }
+
+  .progress-dots { display: flex; gap: 8px; margin-top: 18px; }
+  .p-dot { width: 10px; height: 10px; border-radius: 50%; background: #e8c5cc; }
+  .p-dot.active { background: #c92a48; transform: scale(1.25); }
+</style>
+</head>
+<body onclick="initSuspenseOnFirstTouch()">
+
+<div class="rose-layer" id="rose-layer"></div>
+
+<div class="app-shell lock-theme" id="app-shell">
+  <div class="top-bar" id="top-bar">
+    <button class="pill-btn" id="back-btn" onclick="goBack()" style="visibility: hidden;">← Back</button>
+    <div class="top-badge" id="top-badge">SECRET LOCK 🔒❤️</div>
+    <button class="sound-btn" id="sound-toggle" onclick="toggleMusic()" title="Sound">🔊</button>
+  </div>
+
+  <!-- SCREEN 0: Secret Password Lock Page -->
+  <div class="screen" id="p0">
+    <div class="lock-card">
+      <div class="lock-icon-ring">🔐</div>
+      <h2 style="font-family: 'Playfair Display', serif; font-size: 22px; line-height: 1.4; color: #ffe4ec;">
+        babyy mere dil ki baat sunne ke liye ye password dalna hoga 😳
+      </h2>
+
+      <input type="tel" inputmode="numeric" pattern="[0-9]*" maxlength="4" id="pass-field" class="pass-input" placeholder="••••" oninput="this.value = this.value.replace(/[^0-9]/g, ''); if(this.value.length===4) checkPass();">
+
+      <div class="hint-pink">HINT - BABY meri favourite date..</div>
+
+      <button class="cta-btn" style="background: linear-gradient(135deg, #ff4d88 0%, #be123c 100%);" onclick="checkPass()">
+        Unlock Dil Ki Baat ❤️
+      </button>
+      <p id="pass-err" style="color: #fda4af; font-size: 12.5px; font-weight: 700; margin-top: 10px; min-height: 18px;"></p>
+    </div>
+  </div>
+
+  <!-- PAGE 1: Postcard -->
+  <div class="screen hidden" id="p1">
+    <div class="postcard">
+      <div class="stamp-box">🎁</div>
+      <div class="post-to">TO</div>
+      <div class="post-title">
+        FOR MY LOVE ❤️
+        <span class="post-subname">Sanyogita 💋</span>
+      </div>
+      <div class="post-lines">
+        <strong>Sanyogita,</strong><br>
+        something is waiting for you 😋
+      </div>
+    </div>
+    <button class="cta-btn" onclick="startGift()">Open your gift ➔</button>
+  </div>
+
+  <!-- PAGE 2: From Me To You -->
+  <div class="screen hidden" id="p2">
+    <div style="font-size: 42px;">💐</div>
+    <div class="script-heading">From me to you.</div>
+    <p style="font-size: 14.5px; color: #7a3b4b; font-weight: 600;">This is how much I love you ♾️</p>
+    <div style="font-size: 68px; margin: 14px 0;">👩‍❤️‍👨</div>
+    <div class="quote-card">
+      In your <span class="hl-pink">smile</span>, I found my <span class="hl-green">peace</span>.<br>
+      In your <span class="hl-pink">love</span>, I found my <span class="hl-yellow">home</span>.
+    </div>
+    <div class="script-heading" style="font-size: 29px; margin-bottom: 14px;">See what your baby has made for you 🫂</div>
+    <button class="cta-btn" onclick="goTo('p3')">Tap to go in 👆</button>
+  </div>
+
+  <!-- PAGE 3 & 4: Working Bow on Left -> Heart on Right -->
+  <div class="screen hidden" id="p3">
+    <p style="font-size: 13.5px; font-weight: 800; color: #9e1b32; line-height: 1.4;">
+      ISSI TARAH MERE DIL MEIN APNA PYAR KA TEER MAAR DIYAA 😭😭
+    </p>
+
+    <div class="archery-arena">
+      <div class="bow-left" id="bow-left" onclick="shootArrow()">🏹</div>
+      <div class="flying-arrow" id="flying-arrow">💘</div>
+      <div class="heart-right" id="heart-right">💗</div>
+    </div>
+
+    <p id="bow-hint" style="font-size: 12px; letter-spacing: 1px; color: #8a4b5c; font-weight: 700;">TAP THE BOW ON THE LEFT TO SHOOT</p>
+
+    <div id="arrow-reveal" class="hidden" style="margin-top: 14px;">
+      <div style="font-family: 'Playfair Display', serif; font-size: 23px; font-weight: 700; color: #801326;">Every day, it is you.</div>
+      <div style="font-family: 'Caveat', cursive; font-size: 26px; color: #d6336c; margin-top: 2px;">kissi meri taraf se 😘</div>
+    </div>
+
+    <button class="cta-btn hidden" id="p3-next" style="margin-top: 16px;" onclick="goTo('p5')">Keep going ➔</button>
+  </div>
+
+  <!-- PAGE 5: Red I Love You + Hugging Couple Image -->
+  <div class="screen hidden" id="p5">
+    <div class="grid-card">
+      <p style="font-size: 14px; color: #881337; font-weight: 600;">this one is for you...</p>
+      <div class="red-love-title">I Love You</div>
+      <p style="font-size: 14px; color: #881337; font-weight: 600;">to the best thing that ever happened to me</p>
+      
+      <div class="hug-illustration">
+        <svg width="110" height="110" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="44" cy="40" r="14" fill="#ffccd5"/>
+          <circle cx="76" cy="42" r="13" fill="#ffe5ec"/>
+          <path d="M30 40C30 28 58 28 58 40" stroke="#4a1c28" stroke-width="5" stroke-linecap="round"/>
+          <path d="M63 42C63 30 89 30 89 48" stroke="#6d213c" stroke-width="5" stroke-linecap="round"/>
+          <path d="M26 95C26 70 62 70 62 95" fill="#e11d48"/>
+          <path d="M58 95C58 72 94 72 94 95" fill="#fb7185"/>
+          <path d="M48 76C58 82 68 78 76 74" stroke="#ffccd5" stroke-width="6" stroke-linecap="round"/>
+          <path d="M60 18C60 18 52 10 46 15C41 19 46 26 60 34C74 26 79 19 74 15C68 10 60 18 60 18Z" fill="#e11d48"/>
+        </svg>
+      </div>
+    </div>
+    <button class="cta-btn" style="margin-top: 22px;" onclick="goTo('p6')">Enter Museum ➔</button>
+  </div>
+
+  <!-- PAGE 6: Museum Door (3 Knocks) -->
+  <div class="screen hidden" id="p6">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 24px; color: #591124;">Krish built you a museum.</h2>
+    <p style="font-size: 13.5px; color: #7a3b4b; margin-top: 4px; font-weight: 600;" id="knock-status">Door par 3 baar tap karo! (0/3)</p>
+
+    <div class="museum-door" id="museum-door" onclick="knockDoor()">
+      <div class="door-plaque">The Museum of<br>SANYOGITA<br><span style="font-weight:500; font-size:10px;">one visitor only</span></div>
+      <div class="door-knocker" id="door-knocker">✊</div>
+      <div class="knock-badge" id="knock-badge">Tap Door (0 / 3)</div>
+      <div id="door-inside" class="hidden" style="padding: 18px; color: #591124;">
+        <div style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700;">Come in,<br>Sanyogita ✨</div>
+        <p style="font-size: 12.5px; margin-top: 6px;">Har room sirf tumhare liye hai ❤️</p>
+      </div>
+    </div>
+    <button class="cta-btn hidden" id="enter-rooms-btn" onclick="goTo('p7')">baby apke liye kuch haii 💞</button>
+  </div>
+
+  <!-- PAGE 7: DIKHAA DU BAACHA MERA ?? -->
+  <div class="screen hidden" id="p7">
+    <div style="font-size: 48px; margin-bottom: 10px;">🫣❤️</div>
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 26px; color: #801326; margin-bottom: 24px;">
+      DIKHAA DU BAACHA MERA ??
+    </h2>
+    <div style="display: flex; flex-direction: column; gap: 14px; width: 100%; max-width: 280px;">
+      <button class="cta-btn" onclick="goTo('p8')">A) HAA 😍</button>
+      <button class="cta-btn" style="background: #fff; color: #801326; border: 2px solid #c92a48;" onclick="chooseNahii()">B) NAHII 🙈</button>
+    </div>
+  </div>
+
+  <!-- PAGE 7B: If B) NAHII is clicked -->
+  <div class="screen hidden" id="p7-nahi">
+    <div style="font-size: 54px; margin-bottom: 14px;">💙✨</div>
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 28px; color: #1e3a8a; line-height: 1.3;">
+      KOI BAAT NAHI BABYY,<br>I LOVE YOU ❤️
+    </h2>
+    <p style="font-size: 14.5px; color: #3b82f6; margin-top: 10px; font-weight: 600;">
+      Tumhari khushi mere liye sabse pehle hai 🫂
+    </p>
+  </div>
+
+  <!-- PAGE 8: BABYY PAKKKA DIKHA DUUU -->
+  <div class="screen hidden" id="p8">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 25px; color: #801326;">
+      BABYY PAKKKA DIKHA DUUU
+    </h2>
+    <p id="dodge-msg" style="font-size: 14px; color: #be123c; font-weight: 700; margin-top: 8px; min-height: 22px;"></p>
+
+    <div class="dodging-arena" id="dodging-arena">
+      <button class="red-yes-btn" id="red-yes-btn" onclick="handleRedYes()">YES ❤️</button>
+    </div>
+  </div>
+
+  <!-- PAGE 9: ROOM 1 • The Gallery (1: gb7wR3Sx, 2: HTvkLCLj) -->
+  <div class="screen hidden" id="room1">
+    <div class="room-badge">Room 1 • The Gallery</div>
+    <h2 class="room-title">Our Moments</h2>
+    <p style="font-size: 13px; color: #7a3b4b;">Scratch each gold card with your finger to reveal!</p>
+
+    <div class="scratch-grid">
+      <div class="scratch-frame">
+        <div class="scratch-wrap">
+          <!-- 1: gb7wR3Sx -->
+          <img class="fix-rotate-left" src="https://i.ibb.co/gb7wR3Sx/Screenshot-2026-12-08-18-08-47-03-965bbf4d18d205f782c6b8409c5773a4.jpg" alt="Photo 1">
+          <canvas class="scratch-canvas" id="sc1"></canvas>
+        </div>
+        <div style="font-family: 'Caveat', cursive; font-size: 20px; margin-top: 6px; color: #801326;">Where it all started ❤️</div>
+      </div>
+
+      <div class="scratch-frame">
+        <div class="scratch-wrap">
+          <!-- 2: HTvkLCLj -->
+          <img src="https://i.ibb.co/HTvkLCLj/IMG-20261208-181107-786.jpg" alt="Photo 2">
+          <canvas class="scratch-canvas" id="sc2"></canvas>
+        </div>
+        <div style="font-family: 'Caveat', cursive; font-size: 20px; margin-top: 6px; color: #801326;">My favorite smile ✨</div>
+      </div>
+    </div>
+
+    <button class="cta-btn" onclick="goTo('room2')">Next Room ➔</button>
+    <div class="progress-dots"><div class="p-dot active"></div><div class="p-dot"></div><div class="p-dot"></div><div class="p-dot"></div><div class="p-dot"></div></div>
+  </div>
+
+  <!-- PAGE 10: ROOM 2 • Note Wall -->
+  <div class="screen hidden" id="room2">
+    <div class="room-badge">Room 2 • The Note Wall</div>
+    <h2 class="room-title">Sirf tumhare liye kuch dil ki baatein 💌</h2>
+    <p style="font-size: 13px; color: #7a3b4b;">Tap each note to open it (<span id="note-count">0</span>/5 opened)</p>
+
+    <div class="notes-grid">
+      <div class="note-card" onclick="openNote(this, 'you make ordinary day feel like something ✨')">📄<br><span style="font-size:11px; margin-top:4px;">NOTE 1</span></div>
+      <div class="note-card" onclick="openNote(this, 'you feel like home 🏡❤️')">📄<br><span style="font-size:11px; margin-top:4px;">NOTE 2</span></div>
+      <div class="note-card" onclick="openNote(this, 'itni hi english aati 😭, tu hamesha khush rehna, ❤️')">📄<br><span style="font-size:11px; margin-top:4px;">NOTE 3</span></div>
+      <div class="note-card" onclick="openNote(this, 'lattu ho chuka hu pura babyy tum parr 😭💕')">📄<br><span style="font-size:11px; margin-top:4px;">NOTE 4</span></div>
+      <div class="note-card" onclick="openNote(this, 'smile krte rehna hameshaa babyyy 😊💖')">📄<br><span style="font-size:11px; margin-top:4px;">NOTE 5</span></div>
+    </div>
+
+    <button class="cta-btn" id="room2-next" disabled onclick="goTo('room3')">Open every note first</button>
+    <div class="progress-dots"><div class="p-dot"></div><div class="p-dot active"></div><div class="p-dot"></div><div class="p-dot"></div><div class="p-dot"></div></div>
+  </div>
+
+  <!-- PAGE 11 & 12: ROOM 3 • The Reading Room -->
+  <div class="screen hidden" id="room3">
+    <div class="room-badge">Room 3 • The Reading Room</div>
+    <h2 class="room-title">A Letter For You 💌</h2>
+
+    <div class="wax-envelope" id="wax-env" onclick="breakSeal()">
+      <div class="wax-seal">❤️</div>
+    </div>
+    <p id="seal-hint" style="font-size: 13px; color: #7a3b4b;">Tap the wax seal to open your letter</p>
+
+    <div class="letter-paper hidden" id="opened-letter">
+      <strong>Sanyogita,</strong><br><br>
+      Sach kahoon toh main tumse sabse zyada pyaar karta hoon. Main kabhi tumse alag hone ka soch bhi nahi sakta, aur please tum bhi kabhi mujhse door mat jana — hamesha mere saath rehna. 💕<br><br>
+      Kabhi-kabhi gusse mein kuch keh deta hoon, par yaar tu hi hai mere paas jisse main dil khol kar baat kar sakta hoon. Bas I love you so much! 😘😘❤️<br><br>
+      Tum meri life ka sabse khoobsurat hissa ho, aur har din tumhare saath aur bhi special lagta hai. Hamesha aise hi mere saath rehna meri jaan! 🫂💋
+    </div>
+
+    <button class="cta-btn hidden" id="room3-next" onclick="goTo('room4')">One last room ➔</button>
+    <div class="progress-dots"><div class="p-dot"></div><div class="p-dot"></div><div class="p-dot active"></div><div class="p-dot"></div><div class="p-dot"></div></div>
+  </div>
+
+  <!-- PAGE 13: ROOM 4 • Things I will hold for you -->
+  <div class="screen hidden" id="room4">
+    <div class="room-badge">Room 4 • My Promise</div>
+    <h2 class="room-title">Things I will hold for you</h2>
+    <p style="font-size: 11.5px; letter-spacing: 0.8px; color: #9e1b32; font-weight: 800;">BETWEEN KRISH AND HER HOT SEXY GIRLL 🔥🤤</p>
+
+    <div class="promise-box">
+      <div class="promise-item" onclick="togglePromise(this)">
+        <div class="p-check">✓</div>
+        <div>1. Always listen to you</div>
+      </div>
+      <div class="promise-item" onclick="togglePromise(this)">
+        <div class="p-check">✓</div>
+        <div>2. Kabhi kisi ke liye nhi jaygaa, hamesha babyy saath rahuga</div>
+      </div>
+      <div class="promise-item" onclick="togglePromise(this)">
+        <div class="p-check">✓</div>
+        <div>3. Pick you first everyyy time 💝</div>
+      </div>
+      <div class="sealed-stamp hidden" id="sealed-stamp">SEALED WITH LOVE</div>
+    </div>
+
+    <button class="cta-btn" id="room4-next" disabled onclick="goTo('room5')">Tick every promise (0/3)</button>
+    <div class="progress-dots"><div class="p-dot"></div><div class="p-dot"></div><div class="p-dot"></div><div class="p-dot active"></div><div class="p-dot"></div></div>
+  </div>
+
+  <!-- PAGE 14: ROOM 5 • Mere saath hamesha rahogi? -->
+  <div class="screen hidden" id="room5">
+    <div style="font-size: 32px;">💕</div>
+    <h3 style="font-family: 'Playfair Display', serif; font-size: 22px; color: #801326;">I love you, Sanyogita.</h3>
+    <div class="days-big">1,378</div>
+    <div style="font-size: 11px; letter-spacing: 1.5px; font-weight: 700; color: #9e1b32;">DAYS OF US, SO FAR (SINCE MARCH 2023)</div>
+
+    <div class="keepsake-card">
+      <div style="font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; color: #801326;">
+        Mere saath hamesha rahogi? 🥺❤️
+      </div>
+      <div style="display: flex; justify-content: center; gap: 12px; margin-top: 14px;">
+        <button class="small-choice-btn yes" onclick="answerForever('Ha ❤️')">Ha</button>
+        <button class="small-choice-btn" onclick="answerForever('Na 🙈')">Na</button>
+      </div>
+      <p id="forever-ss-msg" class="hidden" style="margin-top: 12px; font-size: 13.5px; font-weight: 700; color: #be123c;"></p>
+    </div>
+
+    <button class="cta-btn hidden" id="to-page16-btn" style="margin-top: 8px;" onclick="openPage16()">Aakhri Page ➔</button>
+  </div>
+
+  <!-- PAGE 16: Typing Box + Secret Baat Prompt -->
+  <div class="screen hidden" id="p16">
+    <div style="font-size: 36px; margin-bottom: 6px;">💋✨</div>
+    <p style="font-family: 'Playfair Display', serif; font-size: 18px; line-height: 1.4; color: #ffd1e0; font-weight: 600;">
+      babyy agar ye acha laga ho mueseum to ek neeche type karke iska ss le kar mujhe bhej denaa 💋💋
+    </p>
+
+    <textarea class="reply-textarea" placeholder="Yahan kuch pyaara sa type karo babyy... ❤️✍️"></textarea>
+
+    <div class="secret-prompt-box">
+      <p style="font-size: 15px; font-weight: 700; color: #ffe4ec; line-height: 1.4;">
+        ek secret baat aur apne dil ki kahu mera baacha? 😘
+      </p>
+      <div style="display: flex; justify-content: center; gap: 12px; margin-top: 12px;">
+        <button class="small-choice-btn yes" onclick="openNaughtyPage()">A) HAA 😍</button>
+        <button class="small-choice-btn" onclick="openSecretNahi()">B) NAHI 🙈</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 17A: If B) NAHI is clicked -->
+  <div class="screen hidden" id="p-secret-nahi">
+    <div style="font-size: 52px; margin-bottom: 12px;">🥺💔</div>
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 25px; color: #ffd1e0; line-height: 1.4;">
+      OK BABYY NAHI KAHUGA,<br>MUJHE RULA DIYA PAR 😘
+    </h2>
+    <button class="pill-btn" style="margin-top: 22px;" onclick="openNaughtyPage()">Achha chalo kaho ab 👀💋</button>
+  </div>
+
+  <!-- PAGE 17B: Naughty Dark Theme Page (3: HfZ6gpJ9) -->
+  <div class="screen hidden" id="p-naughty">
+    <div style="font-size: 12px; letter-spacing: 1.5px; font-weight: 800; color: #fb7185; text-transform: uppercase;">
+      MERE DIL KI BAAT 🫣🤭🤩
+    </div>
+
+    <div class="naughty-card">
+      <div class="naughty-quote">
+        “I WANNA KISS YOUR PRETTY LIPS THEN MOVE TO YOUR BELLY BUTTON”
+      </div>
+
+      <div class="photo-card-frame">
+        <div class="photo-box-inner">
+          <!-- 3: HfZ6gpJ9 -->
+          <img class="fix-rotate-left" src="https://i.ibb.co/HfZ6gpJ9/Screenshot-2026-12-08-17-42-03-87-1c337646f29875672b5a61192b9010f9.jpg" alt="Photo 3">
+        </div>
+        <div style="font-family: 'Caveat', cursive; font-size: 24px; color: #881337; font-weight: 700; margin-top: 6px;">
+          iss tarah babyy 💋🔥
+        </div>
+      </div>
+    </div>
+
+    <button class="cta-btn" style="background: linear-gradient(135deg, #e11d48 0%, #9f1239 100%); margin-top: 6px;" onclick="openRecreatePage()">
+      ek aur cheez babyy 💋🫣
+    </button>
+  </div>
+
+  <!-- PAGE 18: Romantic Love Theme (4: jP6xT8B3) -->
+  <div class="screen hidden" id="p-recreate">
+    <div style="font-size: 38px; margin-bottom: 6px;">💞✨</div>
+    <div class="script-heading" style="font-size: 38px; color: #800f2f;">For Us... ❤️</div>
+
+    <div class="photo-card-frame" style="margin: 14px 0; border: 2px solid #ff758f;">
+      <div class="photo-box-inner" style="height: 290px;">
+        <!-- 4: jP6xT8B3 -->
+        <img src="https://i.ibb.co/jP6xT8B3/Screenshot-2026-12-08-17-45-30-26-a63b0f8076346d26cbdc1b971a1da2a7.jpg" alt="Photo 4">
+      </div>
+      <div style="font-family: 'Playfair Display', serif; font-size: 19px; color: #800f2f; font-weight: 700; margin-top: 10px;">
+        babyy mujhe ye recreate Krna hai ❤️🫂
+      </div>
+    </div>
+
+    <button class="cta-btn" style="margin-top: 10px;" onclick="openMalkinnPage()">
+      Ek aakhri waada babyy 👑❤️
+    </button>
+  </div>
+
+  <!-- PAGE 19: Sundar Malkinn Page + Type & SS + Tiny White "click" -->
+  <div class="screen hidden" id="p-malkinn">
+    <div class="malkinn-card">
+      <div class="malkinn-crown">👑✨</div>
+      <div class="malkinn-text">
+        Malkinn, main apki ek baat manugaa… vaise toh jindagi bhar manni hai 🫣 par ap jo bhi ek cheez kahegi kabhi bhii, main manugaa! ❤️🫂
+      </div>
+
+      <textarea class="malkinn-input" placeholder="Batao Malkinn, kya hukm hai? Yahan type karo... 👑✍️"></textarea>
+
+      <p style="font-size: 13px; color: #fde68a; font-weight: 700; margin-top: 12px;">
+        Neeche type karke iska SS bhej dena mujhe babyyy 📸💋
+      </p>
+    </div>
+
+    <div class="tiny-white-click" onclick="openWhiteErrorPage()">click</div>
+  </div>
+
+  <!-- PAGE 20: Pure White Code Glitch / Error Page -->
+  <div class="screen hidden" id="p-error" style="align-items: flex-start; text-align: left; width: 100%;">
+    <div style="font-family: 'Fira Code', monospace; font-size: 11px; color: #6b7280; font-weight: 700;">
+      [SYSTEM_DUMP // 0x0001708]
+    </div>
+
+    <div class="error-terminal">function openNaughtyPage() {
+    resetShellThemes();
+    hideScreens();
+    document.getElementById('app-shell').classList.add('naughty-dark-theme');
+    document.getElementById('top-badge').innerText = 'MERE DIL KI BAAT 🫣💋';
+&-
+BOOBIESS DEDO
+    document.getElementById('p-naughty').classList.remove('hidden');
+    window.scrollTo(0, 0);</div>
+
+    <div class="error-banner">
+      ⚠️ BOOBIES SYNTAX ERROR CODE OR CORRUPTED
+    </div>
+
+    <div class="creator-credit">
+      MUSEUM PROJECT CREATED - NOXOP
+    </div>
+  </div>
+
+</div>
+
+<script>
+  var historyStack = ['p0'];
+  var audioCtx = null;
+  var musicPlaying = true;
+  var musicTimer = null;
+  var currentMusicMode = 'suspense';
+
+  function ensureAudio() {
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+  }
+
+  function playSynthTone(freq, duration, volume, type, filterFreq) {
+    if (!audioCtx || !musicPlaying) return;
+    var now = audioCtx.currentTime;
+    var osc = audioCtx.createOscillator();
+    var gain = audioCtx.createGain();
+    var filter = audioCtx.createBiquadFilter();
+
+    osc.type = type || 'sine';
+    osc.frequency.setValueAtTime(freq, now);
+
+    filter.type = 'lowpass';
+    filter.frequency.setValueAtTime(filterFreq || 800, now);
+
+    gain.gain.setValueAtTime(0.0001, now);
+    gain.gain.linearRampToValueAtTime(volume, now + 0.04);
+    gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+    osc.connect(filter);
+    filter.connect(gain);
+    gain.connect(audioCtx.destination);
+
+    osc.start(now);
+    osc.stop(now + duration + 0.05);
+  }
+
+  function startMusicMode(mode) {
+    ensureAudio();
+    currentMusicMode = mode;
+    if (musicTimer) clearInterval(musicTimer);
+    var step = 0;
+
+    if (mode === 'suspense') {
+      var suspNotes = [110.00, 110.00, 116.54, 110.00, 130.81, 123.47, 110.00, 103.83];
+      musicTimer = setInterval(function() {
+        if (!musicPlaying) return;
+        var f = suspNotes[step % suspNotes.length];
+        playSynthTone(f, 0.75, 0.08, 'triangle', 380);
+        if (step % 2 === 1) playSynthTone(f * 4, 0.5, 0.025, 'sine', 1200);
+        step++;
+      }, 550);
+    } else if (mode === 'love') {
+      var loveSeq = [
+        { bass: 220.00, mel: 523.25 },
+        { bass: null,   mel: 493.88 },
+        { bass: 329.63, mel: 523.25 },
+        { bass: null,   mel: 329.63 },
+        { bass: 174.61, mel: 440.00 },
+        { bass: null,   mel: 493.88 },
+        { bass: 261.63, mel: 523.25 },
+        { bass: null,   mel: 392.00 },
+        { bass: 130.81, mel: 659.25 },
+        { bass: null,   mel: 587.33 },
+        { bass: 196.00, mel: 523.25 },
+        { bass: null,   mel: 493.88 },
+        { bass: 196.00, mel: 587.33 },
+        { bass: null,   mel: 659.25 },
+        { bass: 246.94, mel: 493.88 },
+        { bass: null,   mel: 392.00 }
+      ];
+      musicTimer = setInterval(function() {
+        if (!musicPlaying) return;
+        var item = loveSeq[step % loveSeq.length];
+        if (item.bass) playSynthTone(item.bass, 2.1, 0.055, 'triangle', 900);
+        if (item.mel) playSynthTone(item.mel, 1.35, 0.045, 'sine', 1400);
+        step++;
+      }, 520);
+    } else if (mode === 'naughty') {
+      var naughtyBass = [98.00, 98.00, 116.54, 130.81, 87.31, 87.31, 110.00, 123.47];
+      var naughtyChime = [392.00, 466.16, 523.25, 466.16, 349.23, 440.00, 493.88, 587.33];
+      musicTimer = setInterval(function() {
+        if (!musicPlaying) return;
+        playSynthTone(naughtyBass[step % naughtyBass.length], 1.2, 0.085, 'sawtooth', 320);
+        playSynthTone(naughtyChime[step % naughtyChime.length], 1.1, 0.038, 'sine', 1100);
+        step++;
+      }, 620);
+    }
+  }
+
+  var suspenseBooted = false;
+  function initSuspenseOnFirstTouch() {
+    if (!suspenseBooted) {
+      suspenseBooted = true;
+      startMusicMode('suspense');
+    }
+  }
+
+  window.addEventListener('load', function() {
+    try { startMusicMode('suspense'); } catch(e) {}
+  });
+
+  function toggleMusic() {
+    ensureAudio();
+    musicPlaying = !musicPlaying;
+    document.getElementById('sound-toggle').innerText = musicPlaying ? '🔊' : '🔇';
+    if (musicPlaying && !musicTimer) startMusicMode(currentMusicMode);
+  }
+
+  function checkPass() {
+    ensureAudio();
+    var inp = document.getElementById('pass-field');
+    var err = document.getElementById('pass-err');
+    if (inp.value === '1708') {
+      err.innerText = '';
+      startMusicMode('love');
+      goTo('p1');
+    } else {
+      inp.classList.remove('shake-err');
+      void inp.offsetWidth;
+      inp.classList.add('shake-err');
+      err.innerText = 'Galat password babyy! Hint dekho 👀❤️';
+      inp.value = '';
+    }
+  }
+
+  function resetShellThemes() {
+    var shell = document.getElementById('app-shell');
+    shell.classList.remove('lock-theme', 'nahi-theme', 'final-royal-theme', 'naughty-dark-theme', 'love-recreate-theme', 'malkinn-theme', 'error-white-theme');
+    document.getElementById('top-bar').classList.remove('hidden');
+    document.getElementById('top-badge').innerText = 'MERE HONE WALE BAACHO KI MAA ❤️💋';
+  }
+
+  function hideScreens() {
+    var screens = document.querySelectorAll('.screen');
+    for (var i = 0; i < screens.length; i++) screens[i].classList.add('hidden');
+  }
+
+  function startGift() {
+    startMusicMode('love');
+    var layer = document.getElementById('rose-layer');
+    layer.innerHTML = '';
+    var roses = ['🌹', '🌷', '🌸', '🌺'];
+    for (var i = 0; i < 28; i++) {
+      var r = document.createElement('div');
+      r.className = 'falling-rose';
+      r.innerText = roses[i % roses.length];
+      r.style.left = Math.random() * 92 + 'vw';
+      r.style.animationDelay = (Math.random() * 0.9) + 's';
+      layer.appendChild(r);
+    }
+    setTimeout(function() { goTo('p2'); }, 1400);
+  }
+
+  function goTo(id) {
+    resetShellThemes();
+    hideScreens();
+    document.getElementById(id).classList.remove('hidden');
+    if (historyStack[historyStack.length - 1] !== id) historyStack.push(id);
+    document.getElementById('back-btn').style.visibility = (id === 'p0' || id === 'p1') ? 'hidden' : 'visible';
+    if (id === 'room1') initAllScratch();
+    window.scrollTo(0, 0);
+  }
+
+  function goBack() {
+    if (historyStack.length > 1) {
+      historyStack.pop();
+      var prev = historyStack[historyStack.length - 1];
+      if (prev === 'p0') return;
+      resetShellThemes();
+      hideScreens();
+      document.getElementById(prev).classList.remove('hidden');
+      document.getElementById('back-btn').style.visibility = prev === 'p1' ? 'hidden' : 'visible';
+    }
+  }
+
+  function shootArrow() {
+    var bow = document.getElementById('bow-left');
+    var arrow = document.getElementById('flying-arrow');
+    var heart = document.getElementById('heart-right');
+
+    bow.classList.add('aiming');
+    setTimeout(function() { arrow.classList.add('shoot'); }, 180);
+
+    setTimeout(function() {
+      heart.innerText = '💘';
+      heart.style.transform = 'scale(1.25)';
+      document.getElementById('bow-hint').innerText = 'DIRECT HIT! ❤️';
+      document.getElementById('arrow-reveal').classList.remove('hidden');
+      document.getElementById('p3-next').classList.remove('hidden');
+    }, 680);
+  }
+
+  var knocks = 0;
+  function knockDoor() {
+    if (knocks >= 3) return;
+    knocks++;
+    var door = document.getElementById('museum-door');
+    door.classList.remove('door-shake');
+    void door.offsetWidth;
+    door.classList.add('door-shake');
+
+    document.getElementById('knock-status').innerText = 'Door par 3 baar tap karo! (' + knocks + '/3)';
+    document.getElementById('knock-badge').innerText = 'Tap Door (' + knocks + ' / 3)';
+
+    if (knocks === 3) {
+      setTimeout(function() {
+        door.classList.add('opened');
+        document.getElementById('door-knocker').classList.add('hidden');
+        document.getElementById('knock-badge').classList.add('hidden');
+        document.getElementById('door-inside').classList.remove('hidden');
+        document.getElementById('enter-rooms-btn').classList.remove('hidden');
+      }, 280);
+    }
+  }
+
+  function chooseNahii() {
+    hideScreens();
+    document.getElementById('app-shell').classList.add('nahi-theme');
+    document.getElementById('p7-nahi').classList.remove('hidden');
+    document.getElementById('back-btn').style.visibility = 'hidden';
+  }
+
+  var yesClicks = 0;
+  function handleRedYes() {
+    var btn = document.getElementById('red-yes-btn');
+    var msg = document.getElementById('dodge-msg');
+    if (yesClicks === 0) {
+      yesClicks = 1;
+      btn.style.top = '22px';
+      btn.style.left = '24px';
+      msg.innerText = 'BABYY EK BAAR AUR CLICK KAROOO 🫂';
+    } else {
+      goTo('room1');
+    }
+  }
+
+  function initAllScratch() {
+    ['sc1', 'sc2'].forEach(function(cid) {
+      var c = document.getElementById(cid);
+      if (c.dataset.ready) return;
+      c.dataset.ready = '1';
+      var ctx = c.getContext('2d');
+      c.width = c.offsetWidth || 320;
+      c.height = c.offsetHeight || 220;
+      ctx.fillStyle = '#d4af37';
+      ctx.fillRect(0, 0, c.width, c.height);
+      ctx.fillStyle = '#fff8e7';
+      ctx.font = 'bold 15px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('✨ Scratch here to reveal ✨', c.width / 2, c.height / 2);
+
+      var drawing = false;
+      function scratch(e) {
+        if (!drawing) return;
+        var rect = c.getBoundingClientRect();
+        var clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        var clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        var x = clientX - rect.left;
+        var y = clientY - rect.top;
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.beginPath();
+        ctx.arc(x, y, 22, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      c.addEventListener('mousedown', function() { drawing = true; });
+      c.addEventListener('mouseup', function() { drawing = false; });
+      c.addEventListener('mousemove', scratch);
+      c.addEventListener('touchstart', function(e) { drawing = true; scratch(e); });
+      c.addEventListener('touchend', function() { drawing = false; });
+      c.addEventListener('touchmove', function(e) { e.preventDefault(); scratch(e); });
+    });
+  }
+
+  var openedNotes = 0;
+  function openNote(el, text) {
+    if (el.classList.contains('opened')) return;
+    el.classList.add('opened');
+    el.innerText = text;
+    openedNotes++;
+    document.getElementById('note-count').innerText = openedNotes;
+    if (openedNotes === 5) {
+      var btn = document.getElementById('room2-next');
+      btn.disabled = false;
+      btn.innerText = 'Next room ➔';
+    }
+  }
+
+  function breakSeal() {
+    document.getElementById('wax-env').classList.add('hidden');
+    document.getElementById('seal-hint').classList.add('hidden');
+    document.getElementById('opened-letter').classList.remove('hidden');
+    document.getElementById('room3-next').classList.remove('hidden');
+  }
+
+  var checkedCount = 0;
+  function togglePromise(el) {
+    if (el.classList.contains('checked')) return;
+    el.classList.add('checked');
+    checkedCount++;
+    var btn = document.getElementById('room4-next');
+    if (checkedCount < 3) {
+      btn.innerText = 'Tick every promise (' + checkedCount + '/3)';
+    } else {
+      document.getElementById('sealed-stamp').classList.remove('hidden');
+      btn.disabled = false;
+      btn.innerText = 'Sealed! Go to Finale ➔';
+    }
+  }
+
+  function answerForever(ans) {
+    var msg = document.getElementById('forever-ss-msg');
+    msg.innerText = 'Selected: ' + ans + ' — Iska SS le kar bhej do babyy 📸❤️';
+    msg.classList.remove('hidden');
+    document.getElementById('to-page16-btn').classList.remove('hidden');
+  }
+
+  function openPage16() {
+    resetShellThemes();
+    hideScreens();
+    document.getElementById('app-shell').classList.add('final-royal-theme');
+    document.getElementById('top-badge').innerText = 'FOR SANYOGITA ❤️';
+    document.getElementById('p16').classList.remove('hidden');
+  }
+
+  function openSecretNahi() {
+    hideScreens();
+    document.getElementById('p-secret-nahi').classList.remove('hidden');
+  }
+
+  function openNaughtyPage() {
+    resetShellThemes();
+    hideScreens();
+    startMusicMode('naughty');
+    document.getElementById('app-shell').classList.add('naughty-dark-theme');
+    document.getElementById('top-badge').innerText = 'MERE DIL KI BAAT 🫣💋';
+    document.getElementById('p-naughty').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+
+  function openRecreatePage() {
+    resetShellThemes();
+    hideScreens();
+    document.getElementById('app-shell').classList.add('love-recreate-theme');
+    document.getElementById('top-badge').innerText = 'FOR SANYOGITA ❤️';
+    document.getElementById('p-recreate').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+
+  function openMalkinnPage() {
+    resetShellThemes();
+    hideScreens();
+    startMusicMode('love');
+    document.getElementById('app-shell').classList.add('malkinn-theme');
+    document.getElementById('top-badge').innerText = 'FOR MY MALKINN 👑❤️';
+    document.getElementById('p-malkinn').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+
+  function openWhiteErrorPage() {
+    resetShellThemes();
+    hideScreens();
+    document.getElementById('top-bar').classList.add('hidden');
+    document.getElementById('app-shell').classList.add('error-white-theme');
+    document.getElementById('p-error').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+</script>
+
+</body>
+</html>
